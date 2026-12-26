@@ -1,0 +1,6 @@
+server:
+  port: 3200
+llm:
+  model: deepseek-flash
+  api-key: **********
+  base-url: https://api.deepseek.com
